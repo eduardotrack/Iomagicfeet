@@ -1,0 +1,133 @@
+.ham_responsive {
+  display: none;
+  position: relative;
+  background-color: transparent;
+  cursor: pointer;
+  border: unset;
+  height: 28px;
+  width: 28px;
+}
+
+.ham_responsive__ham {
+  width: 18px;
+  height: 1.5px;
+  background-color: #61656b;
+  position: absolute;
+  transition: 0.3s ease;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ham_responsive__ham::after,
+.ham_responsive__ham::before {
+  content: '';
+  width: 18px;
+  height: 1.5px;
+  right: 0;
+  background-color: #61656b;
+  position: absolute;
+}
+
+.ham_responsive__ham::before {
+  top: -5px;
+  right: 0;
+  animation: firstCrossOut 1s forwards;
+}
+
+.ham_responsive__ham::after {
+  top: 5px;
+  left: 0;
+  right: unset;
+  animation: secondCrossOut 1s forwards;
+}
+
+.ham_responsive_active {
+  height: 0;
+}
+
+.ham_responsive_active::before {
+  animation: firstLineIn 0.4s forwards, firstCrossIn 0.4s 0.4s forwards;
+}
+
+.ham_responsive_active::after {
+  animation: secondLineIn 0.4s forwards, secondCrossIn 0.4s 0.4s forwards;
+}
+
+/* Animations */
+@keyframes firstCrossOut {
+  0% {
+    top: 0;
+    width: 18px;
+    transform: rotate(45deg);
+  }
+
+  100% {
+    top: -5px;
+    transform: rotate(0);
+    width: 18px;
+  }
+}
+
+@keyframes firstLineIn {
+  0% {
+    width: 18px;
+    top: -5px;
+  }
+
+  100% {
+    top: 0;
+    width: 18px;
+  }
+}
+
+@keyframes firstCrossIn {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(45deg);
+  }
+}
+
+@keyframes secondCrossOut {
+  0% {
+    top: 0;
+    width: 18px;
+    transform: rotate(-45deg);
+  }
+
+  100% {
+    top: 5px;
+    transform: rotate(0);
+    width: 18px;
+  }
+}
+
+@keyframes secondLineIn {
+  0% {
+    top: 5px;
+  }
+
+  100% {
+    top: 0;
+    width: 18px;
+  }
+}
+
+@keyframes secondCrossIn {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(-45deg);
+  }
+}
+
+@media (max-width: 1119px) {
+  .ham_responsive {
+    display: block;
+  }
+}

@@ -2296,3 +2296,40 @@
     }
   }
 }
+
+
+/* Mega Menu (pd-mega-menu) */
+.flexRow--mega-menu-department-block {
+  position: relative;
+  padding: 0;
+  background-color: #ffffff;
+  height: 590px;
+  border-radius: 0;
+  margin: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.flexRow--mega-menu-department-block
+  :global(.vtex-store-components-3-x-container) {
+  width: 100%;
+}
+
+.flexRowContent--mega-menu-department-block {
+  margin: 0 auto;
+}
+
+.flexRowContent--mega-menu-department-block .stretchChildrenWidth {
+  width: 100% !important;
+}
+
+.flexRowContent--mega-menu-department-block .col {
+  padding: 0;
+}
+
+.flexRowContent--mega-menu-department-block {
+  width: 100%;
+  height: 100%;
+}

@@ -199,5 +199,13 @@
   "my-account-lock-document": {
     "component": "MyAccountLockDocument",
     "composition": "children"
+  },
+  "pd-mega-menu": {
+    "component": "MegaMenu",
+    "composition": "children"
+  },
+  "pd-mega-menu-content": {
+    "component": "MegaMenuContent",
+    "composition": "children"
   }
 }

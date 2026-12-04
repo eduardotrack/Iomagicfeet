@@ -1,0 +1,29 @@
+{
+  "menu-item#pd-mega-menu-link": {
+    "props": {
+      "blockClass": ["mega-menu-department"]
+    }
+  },
+  "menu-item#pd-mega-menu": {
+    "props": {
+      "blockClass": ["mega-menu-department"]
+    },
+    "blocks": ["vtex.menu@2.x:submenu#pd-mega-menu"]
+  },
+  "vtex.menu@2.x:submenu#pd-mega-menu": {
+    "props": {
+      "blockClass": ["mega-menu-department-submenu"],
+      "width": "100%"
+    },
+    "children": ["flex-layout.row#pd-mega-menu"]
+  },
+  "flex-layout.row#pd-mega-menu": {
+    "props": {
+      "blockClass": ["mega-menu-department-block"],
+      "colSizing": "auto",
+      "fullWidth": false,
+      "experimentalHideEmptyCols": true
+    },
+    "children": ["pd-mega-menu-content"]
+  }
+}
