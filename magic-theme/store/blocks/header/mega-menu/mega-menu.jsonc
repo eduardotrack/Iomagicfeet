@@ -1014,15 +1014,63 @@
                   "items": [
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/feminino/nike",
-                      "tagTitle": "tênis feminino",
-                      "text": "tênis feminino"
+                      "href": "/nike/air-force",
+                      "tagTitle": "air force 1",
+                      "text": "air force 1"
                     },
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/masculino/nike",
-                      "tagTitle": "tênis masculino",
-                      "text": "tênis masculino"
+                      "href": "/nike/air-max",
+                      "tagTitle": "air max",
+                      "text": "air max"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/court-borough",
+                      "tagTitle": "court borough",
+                      "text": "court borough"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/dunk",
+                      "tagTitle": "dunk",
+                      "text": "dunk"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/flex-runner",
+                      "tagTitle": "flex runner",
+                      "text": "flex runner"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/revolution",
+                      "tagTitle": "revolution",
+                      "text": "revolution"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/cortez",
+                      "tagTitle": "cortez",
+                      "text": "cortez"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/Mystic",
+                      "tagTitle": "mystic",
+                      "text": "mystic"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/team-hustle",
+                      "tagTitle": "team hustle",
+                      "text": "team hustle"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/S-T--Dynamite",
+                      "tagTitle": "s.t. dynamite",
+                      "text": "s.t. dynamite"
                     }
                   ],
                   "logo": "assets/img/megamenu/marcas/linha-nike.svg",
@@ -1034,15 +1082,69 @@
                   "items": [
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/feminino/adidas",
-                      "tagTitle": "tênis feminino",
-                      "text": "tênis feminino"
+                      "href": "/adidas/break-start",
+                      "tagTitle": "break start",
+                      "text": "break start"
                     },
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/masculino/adidas",
-                      "tagTitle": "tênis masculino",
-                      "text": "tênis masculino"
+                      "href": "/adidas/vl-court",
+                      "tagTitle": "vl court",
+                      "text": "vl court"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/tensaur",
+                      "tagTitle": "tensaur",
+                      "text": "tensaur"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/grand-court",
+                      "tagTitle": "grand court",
+                      "text": "grand court"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/superstar",
+                      "tagTitle": "superstar",
+                      "text": "superstar"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/samba",
+                      "tagTitle": "samba",
+                      "text": "samba"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/campus",
+                      "tagTitle": "campus",
+                      "text": "campus"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/runfalcon",
+                      "tagTitle": "runfalcon",
+                      "text": "runfalcon"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/Lightorama",
+                      "tagTitle": "lightorama",
+                      "text": "lightorama"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/sl-72",
+                      "tagTitle": "sl-72",
+                      "text": "sl-72"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/advantage",
+                      "tagTitle": "advantage",
+                      "text": "advantage"
                     }
                   ],
                   "logo": "assets/img/megamenu/marcas/linha-adidas.svg",
@@ -1050,19 +1152,93 @@
                   "seeAllLink": "/adidas"
                 },
                 {
+                  "__editorItemTitle": "jordan",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/jordan/air-jordan-1",
+                      "tagTitle": "air jordan 1",
+                      "text": "air jordan 1"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-jordan.svg",
+                  "seeAllLabel": "ver tudo em jordan",
+                  "seeAllLink": "/jordan"
+                },
+                {
                   "__editorItemTitle": "puma",
                   "items": [
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/feminino/puma",
-                      "tagTitle": "tênis feminino",
-                      "text": "tênis feminino"
+                      "href": "/puma/carina",
+                      "tagTitle": "carina",
+                      "text": "carina"
                     },
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/masculino/puma",
-                      "tagTitle": "tênis masculino",
-                      "text": "tênis masculino"
+                      "href": "/puma/trinity",
+                      "tagTitle": "trinity",
+                      "text": "trinity"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/rs",
+                      "tagTitle": "rs",
+                      "text": "rs"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/suede",
+                      "tagTitle": "suede",
+                      "text": "suede"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/wired-run",
+                      "tagTitle": "wired run",
+                      "text": "wired run"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/x-ray",
+                      "tagTitle": "x-ray",
+                      "text": "x-ray"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/st-runner",
+                      "tagTitle": "st runner",
+                      "text": "st runner"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/caven",
+                      "tagTitle": "caven",
+                      "text": "caven"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/flexfocus",
+                      "tagTitle": "flexfocus",
+                      "text": "flexfocus"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/rickie",
+                      "tagTitle": "rickie",
+                      "text": "rickie"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/Rebound",
+                      "tagTitle": "rebound",
+                      "text": "rebound"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/skyrocket",
+                      "tagTitle": "skyrocket",
+                      "text": "skyrocket"
                     }
                   ],
                   "logo": "assets/img/megamenu/marcas/linha-puma.svg",
@@ -1070,44 +1246,260 @@
                   "seeAllLink": "/puma"
                 },
                 {
-                  "__editorItemTitle": "fila",
+                  "__editorItemTitle": "converse",
                   "items": [
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/feminino/fila",
-                      "tagTitle": "tênis feminino",
-                      "text": "tênis feminino"
+                      "href": "/converse/chuck-taylor",
+                      "tagTitle": "chuck taylor",
+                      "text": "chuck taylor"
                     },
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/masculino/fila",
-                      "tagTitle": "tênis masculino",
-                      "text": "tênis masculino"
+                      "href": "/converse/my-first",
+                      "tagTitle": "my first",
+                      "text": "my first"
                     }
                   ],
-                  "logo": "assets/img/megamenu/marcas/linha-fila.svg",
-                  "seeAllLabel": "ver tudo em fila",
-                  "seeAllLink": "/fila"
+                  "logo": "assets/img/megamenu/marcas/linha-converse.svg",
+                  "seeAllLabel": "ver tudo em converse",
+                  "seeAllLink": "/converse"
                 },
                 {
                   "__editorItemTitle": "vans",
                   "items": [
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/feminino/vans",
-                      "tagTitle": "tênis feminino",
-                      "text": "tênis feminino"
+                      "href": "/vans/old-skool",
+                      "tagTitle": "old skool",
+                      "text": "old skool"
                     },
                     {
                       "type": "internal",
-                      "href": "/tenis-infantil/masculino/vans",
-                      "tagTitle": "tênis masculino",
-                      "text": "tênis masculino"
+                      "href": "/vans/sk8-hi",
+                      "tagTitle": "sk8 hi",
+                      "text": "sk8 hi"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/vans/ultrarange",
+                      "tagTitle": "ultrarange",
+                      "text": "ultrarange"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/vans/knu-skool",
+                      "tagTitle": "knu skool",
+                      "text": "knu skool"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/vans/hylane",
+                      "tagTitle": "hylane",
+                      "text": "hylane"
                     }
                   ],
                   "logo": "assets/img/megamenu/marcas/linha-vans.svg",
                   "seeAllLabel": "ver tudo em vans",
                   "seeAllLink": "/vans"
+                },
+                {
+                  "__editorItemTitle": "new balance",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/574",
+                      "tagTitle": "574",
+                      "text": "574"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/373",
+                      "tagTitle": "373",
+                      "text": "373"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/520",
+                      "tagTitle": "520",
+                      "text": "520"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/530",
+                      "tagTitle": "530",
+                      "text": "530"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/9060",
+                      "tagTitle": "9060",
+                      "text": "9060"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-new-balance.svg",
+                  "seeAllLabel": "ver tudo em new balance",
+                  "seeAllLink": "/new-balance"
+                },
+                {
+                  "__editorItemTitle": "mizuno",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/mizuno/cool-ride",
+                      "tagTitle": "cool ride",
+                      "text": "cool ride"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/mizuno/space",
+                      "tagTitle": "space",
+                      "text": "space"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-mizuno.svg",
+                  "seeAllLabel": "ver tudo em mizuno",
+                  "seeAllLink": "/mizuno"
+                },
+                {
+                  "__editorItemTitle": "on",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/on/cloud-play",
+                      "tagTitle": "cloud play",
+                      "text": "cloud play"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/on/cloudhero",
+                      "tagTitle": "cloudhero",
+                      "text": "cloudhero"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-on.svg",
+                  "seeAllLabel": "ver tudo em on",
+                  "seeAllLink": "/on"
+                },
+                {
+                  "__editorItemTitle": "veja",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/veja/v-10",
+                      "tagTitle": "v-10",
+                      "text": "v-10"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/v-12",
+                      "tagTitle": "v-12",
+                      "text": "v-12"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/v-90",
+                      "tagTitle": "v-90",
+                      "text": "v-90"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/esplar",
+                      "tagTitle": "esplar",
+                      "text": "esplar"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/volley",
+                      "tagTitle": "volley",
+                      "text": "volley"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/baby",
+                      "tagTitle": "baby",
+                      "text": "baby"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-veja.svg",
+                  "seeAllLabel": "ver tudo em veja",
+                  "seeAllLink": "/veja"
+                },
+                {
+                  "__editorItemTitle": "asics",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/asics/fantasy",
+                      "tagTitle": "fantasy",
+                      "text": "fantasy"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/asics/buzz",
+                      "tagTitle": "buzz",
+                      "text": "buzz"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/asics/Gel-Nyc",
+                      "tagTitle": "gel-nyc",
+                      "text": "gel-nyc"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/asics/novablast",
+                      "tagTitle": "novablast",
+                      "text": "novablast"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-asics.png",
+                  "seeAllLabel": "ver tudo em asics",
+                  "seeAllLink": "/asics"
+                },
+                {
+                  "__editorItemTitle": "skechers",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/skechers/garage",
+                      "tagTitle": "garage",
+                      "text": "garage"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/mermaid",
+                      "tagTitle": "mermaid",
+                      "text": "mermaid"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/rainbow",
+                      "tagTitle": "rainbow",
+                      "text": "rainbow"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/wave",
+                      "tagTitle": "wave",
+                      "text": "wave"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/power-jams",
+                      "tagTitle": "power jams",
+                      "text": "power jams"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/light-storm",
+                      "tagTitle": "light storm",
+                      "text": "light storm"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-skechers.svg",
+                  "seeAllLabel": "ver tudo em skechers",
+                  "seeAllLink": "/skechers"
                 }
               ]
             }
@@ -1796,77 +2188,29 @@
             },
             {
               "__editorItemTitle": "navegue por preço",
-              "type": "accordion",
+              "type": "button",
               "column": "3",
               "items": [
                 {
                   "__editorItemTitle": "até R$ 99,99",
-                  "items": [
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "tênis",
-                      "text": "tênis"
-                    },
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "roupas",
-                      "text": "roupas"
-                    },
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "acessórios",
-                      "text": "acessórios"
-                    }
-                  ]
+                  "link": {
+                    "url": "#",
+                    "attributeTitle": "até R$ 99,99"
+                  }
                 },
                 {
                   "__editorItemTitle": "R$ 100 a R$ 299,99",
-                  "items": [
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "tênis",
-                      "text": "tênis"
-                    },
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "roupas",
-                      "text": "roupas"
-                    },
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "acessórios",
-                      "text": "acessórios"
-                    }
-                  ]
+                  "link": {
+                    "url": "#",
+                    "attributeTitle": "R$ 100 a R$ 299,99"
+                  }
                 },
                 {
                   "__editorItemTitle": "acima de R$ 500,00",
-                  "items": [
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "tênis",
-                      "text": "tênis"
-                    },
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "roupas",
-                      "text": "roupas"
-                    },
-                    {
-                      "type": "internal",
-                      "href": "#",
-                      "tagTitle": "acessórios",
-                      "text": "acessórios"
-                    }
-                  ]
+                  "link": {
+                    "url": "#",
+                    "attributeTitle": "acima de R$ 500,00"
+                  }
                 }
               ]
             },

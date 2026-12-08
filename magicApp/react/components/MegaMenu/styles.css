@@ -913,7 +913,25 @@
   flex-shrink: 0;
   width: 56px;
   height: 56px;
-  object-fit: none;
+  object-fit: scale-down;
+}
+
+/* Sublinks alinhados ao nome da marca (logo 56px + gap 4px) */
+.each_question:has(.megaMenu__accordionLogo) .each_question_content {
+  box-sizing: border-box;
+  padding-left: 60px;
+}
+
+/* Lista de marcas com rolagem */
+.megaMenu__column__content__accordion:has(.megaMenu__accordionLogo) {
+  max-height: 480px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.megaMenu__column__content__accordion:has(.megaMenu__accordionLogo)
+  .each_question {
+  flex-shrink: 0;
 }
 
 /* Grade de marcas conforme o Figma (Roupas): logo no tamanho original */
@@ -927,4 +945,58 @@
 
 .megaMenu__column:not(.fullWidth) .megaMenu__brandImage {
   object-fit: scale-down;
+}
+
+/* Navegue por preço: caixas com link direto, sem dropdown */
+.megaMenu__column:has(.megaMenu__column__content__buttons) {
+  width: 195px;
+}
+
+.megaMenu__column__content__buttons {
+  margin-top: 8px;
+}
+
+.megaMenu__column__content__buttonItem {
+  flex-basis: 100%;
+  max-width: none;
+  min-height: 46px;
+  padding: 0 12px;
+  border-color: rgba(0, 0, 0, 0.12);
+  border-radius: 6px;
+}
+
+/* Tamanhos em 4 por linha na coluna de preço */
+.megaMenu__content__columnGroup:has(.megaMenu__column__content__buttons)
+  .links_sizes {
+  width: 200px;
+}
+
+/* Telas abaixo de 1536px: grade de marcas menor para as 5 colunas caberem */
+@media (min-width: 1025px) and (max-width: 1535px) {
+  .megaMenu__content__wrapper {
+    padding: 24px;
+  }
+
+  .megaMenu__column:not(.fullWidth) .megaMenu__column__content__images {
+    width: 312px;
+  }
+
+  .megaMenu__column:not(.fullWidth) .megaMenu__brand {
+    width: 56px;
+    height: 56px;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1439px) {
+  .megaMenu__content__columns {
+    gap: 12px;
+  }
+
+  .megaMenu__content__columnGroup {
+    padding-right: 12px;
+  }
+
+  .megaMenu__content__bannerTitle {
+    font-size: 20px;
+  }
 }
