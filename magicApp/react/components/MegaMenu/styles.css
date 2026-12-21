@@ -1000,3 +1000,37 @@
     font-size: 20px;
   }
 }
+
+/* Marca sem logo: mostra o nome */
+.megaMenu__brandName {
+  font-size: 11px;
+  font-weight: 700;
+  color: #0b0c0c;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Outlet: 23 tamanhos em 5 por linha, sem rolagem na coluna */
+.megaMenu__content__columnGroup:has(.megaMenu__column__content__buttons)
+  .links_sizes {
+  gap: 5px;
+}
+
+.megaMenu__content__columnGroup:has(.megaMenu__column__content__buttons)
+  .links_sizes
+  .megaMenu__linkItem {
+  width: 36px;
+  height: 36px;
+}
+
+/* Folga para a barra de rolagem do menu em telas baixas */
+@media (min-width: 1025px) and (max-width: 1439px) {
+  .megaMenu__column:not(.fullWidth) .megaMenu__column__content__images {
+    width: 302px;
+  }
+
+  .megaMenu__column:not(.fullWidth) .megaMenu__brand {
+    width: 54px;
+    height: 54px;
+  }
+}

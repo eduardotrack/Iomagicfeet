@@ -179,12 +179,18 @@ export function buildColumnContent(item) {
             className={styles.megaMenu__brand}
             href={brand.link && brand.link.url}
           >
-            <img
-              className={styles.megaMenu__brandImage}
-              src={brand.image}
-              alt={brand.altText || brand.__editorItemTitle}
-              loading="lazy"
-            />
+            {brand.image ? (
+              <img
+                className={styles.megaMenu__brandImage}
+                src={brand.image}
+                alt={brand.altText || brand.__editorItemTitle}
+                loading="lazy"
+              />
+            ) : (
+              <span className={styles.megaMenu__brandName}>
+                {brand.__editorItemTitle}
+              </span>
+            )}
           </a>
         ))}
       </div>
