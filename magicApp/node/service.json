@@ -1,0 +1,12 @@
+{
+  "stack": "nodejs",
+  "memory": 1024,
+  "ttl": 60,
+  "timeout": 60,
+  "routes": {
+    "getNossasLojas": {
+      "path": "/_v/get-nossas-lojas",
+      "public": true
+    }
+  }
+}
