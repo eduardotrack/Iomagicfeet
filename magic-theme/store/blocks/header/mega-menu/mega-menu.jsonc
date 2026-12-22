@@ -1,0 +1,2741 @@
+{
+  "pd-mega-menu": {
+    "title": "Panda | Header - Mega Menu",
+    "props": {
+      "MenuItem": "menu-item#pd-mega-menu",
+      "MenuItemNormal": "menu-item#pd-mega-menu-link",
+      "footerLinks": {
+        "content": [
+          {
+            "title": "Nossas lojas",
+            "icon": "assets/img/megamenu/location-icon.svg",
+            "openNewTab": false,
+            "link": "/institucional/nossas-lojas"
+          },
+          {
+            "title": "Seja um franqueado",
+            "icon": "assets/img/megamenu/store-icon.svg",
+            "openNewTab": false,
+            "link": "/institucional/seja-um-franqueado"
+          },
+          {
+            "title": "Central de Relacionamento",
+            "icon": "assets/img/megamenu/headset-icon.svg",
+            "openNewTab": false,
+            "link": "/atendimento"
+          }
+        ],
+        "bottom": {
+          "mvpApp": {
+            "icon": "assets/img/megamenu/app-mvp-icon.png",
+            "appStoreLink": "#",
+            "googlePlayLink": "#"
+          },
+          "save1App": {
+            "icon": "assets/img/megamenu/app-save1-icon.svg",
+            "appStoreLink": "#",
+            "googlePlayLink": "#"
+          },
+          "facebook": {
+            "link": "#",
+            "icon": "assets/img/megamenu/facebook-icon.svg"
+          },
+          "instagram": {
+            "link": "#",
+            "icon": "assets/img/megamenu/instagram-icon.svg"
+          }
+        }
+      },
+      "items": [
+        {
+          "type": "internal",
+          "href": "/novidades",
+          "tagTitle": "Novidades",
+          "__editorItemTitle": "Novidades",
+          "banner": {
+            "image": {
+              "desktop": "assets/img/megamenu/destaques/banner-dunk-low.png",
+              "mobile": ""
+            },
+            "title": "Nike dunk low",
+            "logo": "assets/img/megamenu/destaques/banner-logo-nike.svg",
+            "link": {
+              "url": "/nike"
+            }
+          },
+          "items": [
+            {
+              "__editorItemTitle": "tênis",
+              "type": "menu",
+              "column": "1",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/novidades-tenis-infantis-nike",
+                  "tagTitle": "nike",
+                  "text": "nike"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-tenis-infantis-adidas",
+                  "tagTitle": "adidas",
+                  "text": "adidas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-tenis-infantis-jordan",
+                  "tagTitle": "jordan",
+                  "text": "jordan"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-tenis-infantis-asics",
+                  "tagTitle": "asics",
+                  "text": "asics"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-tenis-infantis-fila",
+                  "tagTitle": "fila",
+                  "text": "fila"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-tenis-infantis-mizuno",
+                  "tagTitle": "mizuno",
+                  "text": "mizuno"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-tenis-infantis-on",
+                  "tagTitle": "on",
+                  "text": "on"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-tenis-infantis-new-balance",
+                  "tagTitle": "new balance",
+                  "text": "new balance"
+                }
+              ],
+              "link": "/novidades-tenis-infantis",
+              "linkLabel": "ver tudo em tênis"
+            },
+            {
+              "__editorItemTitle": "chinelos e sandálias",
+              "type": "menu",
+              "column": "1",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/novidades-chinelos-e-sandalias-infantis-nike",
+                  "tagTitle": "nike",
+                  "text": "nike"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-chinelos-e-sandalias-infantis-adidas",
+                  "tagTitle": "adidas",
+                  "text": "adidas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-chinelos-e-sandalias-infantis-jordan",
+                  "tagTitle": "puma",
+                  "text": "puma"
+                }
+              ],
+              "link": "/novidades-chinelos-e-sandalias-infantis",
+              "linkLabel": "ver tudo em chinelos e sandálias"
+            },
+            {
+              "__editorItemTitle": "roupas",
+              "type": "menu",
+              "column": "2",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/novidades-roupas-infantis-calcas",
+                  "tagTitle": "calças",
+                  "text": "calças"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-roupas-infantis-camisetas",
+                  "tagTitle": "camisetas",
+                  "text": "camisetas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-roupas-infantis-blusoes",
+                  "tagTitle": "blusões",
+                  "text": "blusões"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-roupas-infantis-conjuntos",
+                  "tagTitle": "conjuntos",
+                  "text": "conjuntos"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-roupas-infantis-shorts-e-bermudas",
+                  "tagTitle": "shorts e bermudas",
+                  "text": "shorts e bermudas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-roupas-infantis-regatas",
+                  "tagTitle": "regatas",
+                  "text": "regatas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-roupas-infantis-jaquetas",
+                  "tagTitle": "jaquetas",
+                  "text": "jaquetas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-roupas-infantis-meias",
+                  "tagTitle": "meias",
+                  "text": "meias"
+                }
+              ],
+              "link": "/novidades-roupas-infantis",
+              "linkLabel": "ver tudo em roupas"
+            },
+            {
+              "__editorItemTitle": "acessórios",
+              "type": "menu",
+              "column": "2",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/novidades-acessorios-infantis-bones-e-buckets",
+                  "tagTitle": "bonés e buckets",
+                  "text": "bonés e buckets"
+                },
+                {
+                  "type": "internal",
+                  "href": "/novidades-acessorios-infantis-bolsas-e-mochilas",
+                  "tagTitle": "bolsas e mochilas",
+                  "text": "bolsas e mochilas"
+                }
+              ],
+              "link": "/novidades-acessorios-infantis",
+              "linkLabel": "ver tudo em acessórios"
+            },
+            {
+              "__editorItemTitle": "tendências",
+              "type": "menu",
+              "column": "3",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "#",
+                  "tagTitle": "adidas Evo SL",
+                  "text": "adidas Evo SL"
+                },
+                {
+                  "type": "internal",
+                  "href": "#",
+                  "tagTitle": "new balance 9060",
+                  "text": "new balance 9060"
+                },
+                {
+                  "type": "internal",
+                  "href": "#",
+                  "tagTitle": "puma speedcat",
+                  "text": "puma speedcat"
+                },
+                {
+                  "type": "internal",
+                  "href": "#",
+                  "tagTitle": "nike air force",
+                  "text": "nike air force"
+                }
+              ]
+            },
+            {
+              "__editorItemTitle": "marcas",
+              "type": "marcas",
+              "column": "4",
+              "items": [
+                {
+                  "__editorItemTitle": "adidas",
+                  "image": "assets/img/megamenu/marcas/adidas.svg",
+                  "link": {
+                    "url": "/novidades-adidas",
+                    "attributeTitle": "adidas"
+                  },
+                  "altText": "adidas"
+                },
+                {
+                  "__editorItemTitle": "asics",
+                  "image": "assets/img/megamenu/marcas/asics.svg",
+                  "link": {
+                    "url": "/novidades-asics",
+                    "attributeTitle": "asics"
+                  },
+                  "altText": "asics"
+                },
+                {
+                  "__editorItemTitle": "converse",
+                  "image": "assets/img/megamenu/marcas/converse.svg",
+                  "link": {
+                    "url": "/novidades-converse",
+                    "attributeTitle": "converse"
+                  },
+                  "altText": "converse"
+                },
+                {
+                  "__editorItemTitle": "fila",
+                  "image": "assets/img/megamenu/marcas/fila.svg",
+                  "link": {
+                    "url": "/novidades-fila",
+                    "attributeTitle": "fila"
+                  },
+                  "altText": "fila"
+                },
+                {
+                  "__editorItemTitle": "jansport",
+                  "image": "assets/img/megamenu/marcas/jansport.svg",
+                  "link": {
+                    "url": "/novidades-jansport",
+                    "attributeTitle": "jansport"
+                  },
+                  "altText": "jansport"
+                },
+                {
+                  "__editorItemTitle": "mizuno",
+                  "image": "assets/img/megamenu/marcas/mizuno.svg",
+                  "link": {
+                    "url": "/novidades-mizuno",
+                    "attributeTitle": "mizuno"
+                  },
+                  "altText": "mizuno"
+                },
+                {
+                  "__editorItemTitle": "new balance",
+                  "image": "assets/img/megamenu/marcas/new-balance.svg",
+                  "link": {
+                    "url": "/novidades-new-balance",
+                    "attributeTitle": "new balance"
+                  },
+                  "altText": "new balance"
+                },
+                {
+                  "__editorItemTitle": "marca 08",
+                  "image": "assets/img/megamenu/marcas/marca-08.svg",
+                  "link": {
+                    "url": "#",
+                    "attributeTitle": "marca 08"
+                  },
+                  "altText": "marca 08"
+                },
+                {
+                  "__editorItemTitle": "step defend",
+                  "image": "assets/img/megamenu/marcas/step-defend.svg",
+                  "link": {
+                    "url": "/step-defend",
+                    "attributeTitle": "step defend"
+                  },
+                  "altText": "step defend"
+                },
+                {
+                  "__editorItemTitle": "under armour",
+                  "image": "assets/img/megamenu/marcas/under-armour.svg",
+                  "link": {
+                    "url": "/novidades-under-armour",
+                    "attributeTitle": "under armour"
+                  },
+                  "altText": "under armour"
+                },
+                {
+                  "__editorItemTitle": "vans",
+                  "image": "assets/img/megamenu/marcas/vans.svg",
+                  "link": {
+                    "url": "/novidades-vans",
+                    "attributeTitle": "vans"
+                  },
+                  "altText": "vans"
+                },
+                {
+                  "__editorItemTitle": "nike",
+                  "image": "assets/img/megamenu/marcas/nike.svg",
+                  "link": {
+                    "url": "/novidades-nike",
+                    "attributeTitle": "nike"
+                  },
+                  "altText": "nike"
+                },
+                {
+                  "__editorItemTitle": "on",
+                  "image": "assets/img/megamenu/marcas/on.svg",
+                  "link": {
+                    "url": "/novidades-on",
+                    "attributeTitle": "on"
+                  },
+                  "altText": "on"
+                },
+                {
+                  "__editorItemTitle": "puma",
+                  "image": "assets/img/megamenu/marcas/puma.svg",
+                  "link": {
+                    "url": "/novidades-puma",
+                    "attributeTitle": "puma"
+                  },
+                  "altText": "puma"
+                },
+                {
+                  "__editorItemTitle": "lupo",
+                  "image": "assets/img/megamenu/marcas/lupo.svg",
+                  "link": {
+                    "url": "/novidades-lupo",
+                    "attributeTitle": "lupo"
+                  },
+                  "altText": "lupo"
+                }
+              ],
+              "link": "/novidades-marcas",
+              "linkLabel": "ver tudo"
+            }
+          ]
+        },
+        {
+          "type": "internal",
+          "href": "#",
+          "tagTitle": "Mais Vendidos",
+          "__editorItemTitle": "Mais Vendidos",
+          "items": [
+            {
+              "__editorItemTitle": "tênis",
+              "type": "infoCards",
+              "column": "1",
+              "items": [
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 550",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-550.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 1906",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-1906.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530-look.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530-look.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530-look.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530-look.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530-look.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530-look.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530-look.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                }
+              ]
+            },
+            {
+              "__editorItemTitle": "roupas",
+              "type": "infoCards",
+              "column": "1",
+              "items": [
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance 530",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-530.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                }
+              ],
+              "mobileItems": [
+                {
+                  "text": "adidas originals sport",
+                  "imageUrl": "assets/img/megamenu/destaques/adidas-originals-sport.png",
+                  "url": "#",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-550.png",
+                  "url": "/new-balance",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-550.png",
+                  "url": "/new-balance",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-550.png",
+                  "url": "/new-balance",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-550.png",
+                  "url": "/new-balance",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-550.png",
+                  "url": "/new-balance",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-550.png",
+                  "url": "/new-balance",
+                  "textPosition": "botton"
+                },
+                {
+                  "text": "new balance",
+                  "imageUrl": "assets/img/megamenu/destaques/new-balance-550.png",
+                  "url": "/new-balance",
+                  "textPosition": "botton"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "internal",
+          "href": "/tenis-infantis",
+          "tagTitle": "Tênis",
+          "__editorItemTitle": "Tênis",
+          "items": [
+            {
+              "__editorItemTitle": "feminino",
+              "type": "accordion",
+              "column": "1",
+              "items": [
+                {
+                  "__editorItemTitle": "tênis",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/adidas",
+                      "tagTitle": "adidas",
+                      "text": "adidas"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/asics",
+                      "tagTitle": "asics",
+                      "text": "asics"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/converse",
+                      "tagTitle": "converse",
+                      "text": "converse"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/fila",
+                      "tagTitle": "fila",
+                      "text": "fila"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/flowfa",
+                      "tagTitle": "flowfa",
+                      "text": "flowfa"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/jordan",
+                      "tagTitle": "jordan",
+                      "text": "jordan"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/mizuno",
+                      "tagTitle": "mizuno",
+                      "text": "mizuno"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/new-balance",
+                      "tagTitle": "new balance",
+                      "text": "new balance"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/nike",
+                      "tagTitle": "nike",
+                      "text": "nike"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/olympikus",
+                      "tagTitle": "olympikus",
+                      "text": "olympikus"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/on",
+                      "tagTitle": "on",
+                      "text": "on"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/puma",
+                      "tagTitle": "puma",
+                      "text": "puma"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/skechers",
+                      "tagTitle": "skechers",
+                      "text": "skechers"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/under-armour",
+                      "tagTitle": "under armour",
+                      "text": "under armour"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/vans",
+                      "tagTitle": "vans",
+                      "text": "vans"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/feminino/veja",
+                      "tagTitle": "veja",
+                      "text": "veja"
+                    }
+                  ],
+                  "seeAllLabel": "ver tudo",
+                  "seeAllLink": "/tenis-infantis/feminino"
+                },
+                {
+                  "__editorItemTitle": "chinelos e sandálias",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/adidas",
+                      "tagTitle": "adidas",
+                      "text": "adidas"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/cartago",
+                      "tagTitle": "cartago",
+                      "text": "cartago"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/crocs",
+                      "tagTitle": "crocs",
+                      "text": "crocs"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/fila",
+                      "tagTitle": "fila",
+                      "text": "fila"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/flowfa",
+                      "tagTitle": "flowfa",
+                      "text": "flowfa"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/jordan",
+                      "tagTitle": "jordan",
+                      "text": "jordan"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/nike",
+                      "tagTitle": "nike",
+                      "text": "nike"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/puma",
+                      "tagTitle": "puma",
+                      "text": "puma"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/rider",
+                      "tagTitle": "rider",
+                      "text": "rider"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/vans",
+                      "tagTitle": "vans",
+                      "text": "vans"
+                    }
+                  ],
+                  "seeAllLabel": "ver tudo",
+                  "seeAllLink": "/chinelos-e-sandalias-infantis"
+                },
+                {
+                  "__editorItemTitle": "chuteiras",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/adidas",
+                      "tagTitle": "adidas",
+                      "text": "adidas"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/mizuno",
+                      "tagTitle": "mizuno",
+                      "text": "mizuno"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/nike",
+                      "tagTitle": "nike",
+                      "text": "nike"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/penalty",
+                      "tagTitle": "penalty",
+                      "text": "penalty"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/puma",
+                      "tagTitle": "puma",
+                      "text": "puma"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/umbro",
+                      "tagTitle": "umbro",
+                      "text": "umbro"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/olympikus/chuteiras",
+                      "tagTitle": "olympikus",
+                      "text": "olympikus"
+                    }
+                  ],
+                  "seeAllLabel": "ver tudo",
+                  "seeAllLink": "/chuteiras-infantis"
+                }
+              ],
+              "link": "/tenis-infantis/feminino",
+              "linkLabel": "ver todos em feminino"
+            },
+            {
+              "__editorItemTitle": "masculino",
+              "type": "accordion",
+              "column": "2",
+              "items": [
+                {
+                  "__editorItemTitle": "tênis",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/adidas",
+                      "tagTitle": "adidas",
+                      "text": "adidas"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/asics",
+                      "tagTitle": "asics",
+                      "text": "asics"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/converse",
+                      "tagTitle": "converse",
+                      "text": "converse"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/fila",
+                      "tagTitle": "fila",
+                      "text": "fila"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/flowfa",
+                      "tagTitle": "flowfa",
+                      "text": "flowfa"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/jordan",
+                      "tagTitle": "jordan",
+                      "text": "jordan"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/mizuno",
+                      "tagTitle": "mizuno",
+                      "text": "mizuno"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/new-balance",
+                      "tagTitle": "new balance",
+                      "text": "new balance"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/nike",
+                      "tagTitle": "nike",
+                      "text": "nike"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/olympikus",
+                      "tagTitle": "olympikus",
+                      "text": "olympikus"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/on",
+                      "tagTitle": "on",
+                      "text": "on"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/puma",
+                      "tagTitle": "puma",
+                      "text": "puma"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/skechers",
+                      "tagTitle": "skechers",
+                      "text": "skechers"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/under-armour",
+                      "tagTitle": "under armour",
+                      "text": "under armour"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/vans",
+                      "tagTitle": "vans",
+                      "text": "vans"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/tenis-infantis/masculino/veja",
+                      "tagTitle": "veja",
+                      "text": "veja"
+                    }
+                  ],
+                  "seeAllLabel": "ver tudo",
+                  "seeAllLink": "/tenis-infantis/masculino"
+                },
+                {
+                  "__editorItemTitle": "chinelos e sandálias",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/adidas",
+                      "tagTitle": "adidas",
+                      "text": "adidas"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/cartago",
+                      "tagTitle": "cartago",
+                      "text": "cartago"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/crocs",
+                      "tagTitle": "crocs",
+                      "text": "crocs"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/fila",
+                      "tagTitle": "fila",
+                      "text": "fila"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/flowfa",
+                      "tagTitle": "flowfa",
+                      "text": "flowfa"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/jordan",
+                      "tagTitle": "jordan",
+                      "text": "jordan"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/nike",
+                      "tagTitle": "nike",
+                      "text": "nike"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/puma",
+                      "tagTitle": "puma",
+                      "text": "puma"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/rider",
+                      "tagTitle": "rider",
+                      "text": "rider"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chinelos-e-sandalias-infantis/vans",
+                      "tagTitle": "vans",
+                      "text": "vans"
+                    }
+                  ],
+                  "seeAllLabel": "ver tudo",
+                  "seeAllLink": "/chinelos-e-sandalias-infantis"
+                },
+                {
+                  "__editorItemTitle": "chuteiras",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/adidas",
+                      "tagTitle": "adidas",
+                      "text": "adidas"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/mizuno",
+                      "tagTitle": "mizuno",
+                      "text": "mizuno"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/nike",
+                      "tagTitle": "nike",
+                      "text": "nike"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/penalty",
+                      "tagTitle": "penalty",
+                      "text": "penalty"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/puma",
+                      "tagTitle": "puma",
+                      "text": "puma"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/chuteiras-infantis/umbro",
+                      "tagTitle": "umbro",
+                      "text": "umbro"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/olympikus/chuteiras",
+                      "tagTitle": "olympikus",
+                      "text": "olympikus"
+                    }
+                  ],
+                  "seeAllLabel": "ver tudo",
+                  "seeAllLink": "/chuteiras-infantis"
+                }
+              ],
+              "link": "/tenis-infantis/masculino",
+              "linkLabel": "ver todos em masculino"
+            },
+            {
+              "__editorItemTitle": "tamanhos",
+              "type": "tamanho",
+              "column": "3",
+              "link": "/tenis-infantis",
+              "linkLabel": "ver todos os tamanhos",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/16?map=c,specificationFilter_12",
+                  "tagTitle": "16",
+                  "text": "16"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/17?map=c,specificationFilter_12",
+                  "tagTitle": "17",
+                  "text": "17"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/18?map=c,specificationFilter_12",
+                  "tagTitle": "18",
+                  "text": "18"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/19?map=c,specificationFilter_12",
+                  "tagTitle": "19",
+                  "text": "19"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/20?map=c,specificationFilter_12",
+                  "tagTitle": "20",
+                  "text": "20"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/21?map=c,specificationFilter_12",
+                  "tagTitle": "21",
+                  "text": "21"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/22?map=c,specificationFilter_12",
+                  "tagTitle": "22",
+                  "text": "22"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/23?map=c,specificationFilter_12",
+                  "tagTitle": "23",
+                  "text": "23"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/24?map=c,specificationFilter_12",
+                  "tagTitle": "24",
+                  "text": "24"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/25?map=c,specificationFilter_12",
+                  "tagTitle": "25",
+                  "text": "25"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/26?map=c,specificationFilter_12",
+                  "tagTitle": "26",
+                  "text": "26"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/27?map=c,specificationFilter_12",
+                  "tagTitle": "27",
+                  "text": "27"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/28?map=c,specificationFilter_12",
+                  "tagTitle": "28",
+                  "text": "28"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/29?map=c,specificationFilter_12",
+                  "tagTitle": "29",
+                  "text": "29"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/30?map=c,specificationFilter_12",
+                  "tagTitle": "30",
+                  "text": "30"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/31?map=c,specificationFilter_12",
+                  "tagTitle": "31",
+                  "text": "31"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/32?map=c,specificationFilter_12",
+                  "tagTitle": "32",
+                  "text": "32"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/33?map=c,specificationFilter_12",
+                  "tagTitle": "33",
+                  "text": "33"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/34?map=c,specificationFilter_12",
+                  "tagTitle": "34",
+                  "text": "34"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/35?map=c,specificationFilter_12",
+                  "tagTitle": "35",
+                  "text": "35"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/36?map=c,specificationFilter_12",
+                  "tagTitle": "36",
+                  "text": "36"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/37?map=c,specificationFilter_12",
+                  "tagTitle": "37",
+                  "text": "37"
+                },
+                {
+                  "type": "internal",
+                  "href": "/tenis-infantis/38?map=c,specificationFilter_12",
+                  "tagTitle": "38",
+                  "text": "38"
+                }
+              ]
+            },
+            {
+              "__editorItemTitle": "marcas",
+              "type": "accordion",
+              "column": "4",
+              "items": [
+                {
+                  "__editorItemTitle": "nike",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/nike/air-force",
+                      "tagTitle": "air force 1",
+                      "text": "air force 1"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/air-max",
+                      "tagTitle": "air max",
+                      "text": "air max"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/court-borough",
+                      "tagTitle": "court borough",
+                      "text": "court borough"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/dunk",
+                      "tagTitle": "dunk",
+                      "text": "dunk"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/flex-runner",
+                      "tagTitle": "flex runner",
+                      "text": "flex runner"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/revolution",
+                      "tagTitle": "revolution",
+                      "text": "revolution"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/cortez",
+                      "tagTitle": "cortez",
+                      "text": "cortez"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/mystic",
+                      "tagTitle": "mystic",
+                      "text": "mystic"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/team-hustle",
+                      "tagTitle": "team hustle",
+                      "text": "team hustle"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/nike/S-T--Dynamite",
+                      "tagTitle": "s.t. dynamite",
+                      "text": "s.t. dynamite"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-nike.svg",
+                  "seeAllLabel": "ver tudo em nike",
+                  "seeAllLink": "/nike"
+                },
+                {
+                  "__editorItemTitle": "adidas",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/adidas/break-start",
+                      "tagTitle": "break start",
+                      "text": "break start"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/vl-court",
+                      "tagTitle": "vl court",
+                      "text": "vl court"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/tensaur",
+                      "tagTitle": "tensaur",
+                      "text": "tensaur"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/grand-court",
+                      "tagTitle": "grand court",
+                      "text": "grand court"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/superstar",
+                      "tagTitle": "superstar",
+                      "text": "superstar"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/samba",
+                      "tagTitle": "samba",
+                      "text": "samba"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/campus",
+                      "tagTitle": "campus",
+                      "text": "campus"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/runfalcon",
+                      "tagTitle": "runfalcon",
+                      "text": "runfalcon"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/lightorama",
+                      "tagTitle": "lightorama",
+                      "text": "lightorama"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/sl-72",
+                      "tagTitle": "sl-72",
+                      "text": "sl-72"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/adidas/advantage",
+                      "tagTitle": "advantage",
+                      "text": "advantage"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-adidas.svg",
+                  "seeAllLabel": "ver tudo em adidas",
+                  "seeAllLink": "/adidas"
+                },
+                {
+                  "__editorItemTitle": "jordan",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/jordan/air-jordan-1",
+                      "tagTitle": "air jordan 1",
+                      "text": "air jordan 1"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-jordan.svg",
+                  "seeAllLabel": "ver tudo em jordan",
+                  "seeAllLink": "/jordan"
+                },
+                {
+                  "__editorItemTitle": "puma",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/puma/carina",
+                      "tagTitle": "carina",
+                      "text": "carina"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/trinity",
+                      "tagTitle": "trinity",
+                      "text": "trinity"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/rs",
+                      "tagTitle": "rs",
+                      "text": "rs"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/suede",
+                      "tagTitle": "suede",
+                      "text": "suede"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/wired-run",
+                      "tagTitle": "wired run",
+                      "text": "wired run"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/x-ray",
+                      "tagTitle": "x-ray",
+                      "text": "x-ray"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/st-runner",
+                      "tagTitle": "st runner",
+                      "text": "st runner"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/caven",
+                      "tagTitle": "caven",
+                      "text": "caven"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/flexfocus",
+                      "tagTitle": "flexfocus",
+                      "text": "flexfocus"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/rickie",
+                      "tagTitle": "rickie",
+                      "text": "rickie"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/rebound",
+                      "tagTitle": "rebound",
+                      "text": "rebound"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/puma/skyrocket",
+                      "tagTitle": "skyrocket",
+                      "text": "skyrocket"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-puma.svg",
+                  "seeAllLabel": "ver tudo em puma",
+                  "seeAllLink": "/puma"
+                },
+                {
+                  "__editorItemTitle": "converse",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/converse/chuck-taylor",
+                      "tagTitle": "chuck taylor",
+                      "text": "chuck taylor"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/converse/my-first",
+                      "tagTitle": "my first",
+                      "text": "my first"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-converse.svg",
+                  "seeAllLabel": "ver tudo em converse",
+                  "seeAllLink": "/converse"
+                },
+                {
+                  "__editorItemTitle": "vans",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/vans/old-skool",
+                      "tagTitle": "old skool",
+                      "text": "old skool"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/vans/sk8-hi",
+                      "tagTitle": "sk8 hi",
+                      "text": "sk8 hi"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/vans/ultrarange",
+                      "tagTitle": "ultrarange",
+                      "text": "ultrarange"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/vans/knu-skool",
+                      "tagTitle": "knu skool",
+                      "text": "knu skool"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/vans/hylane",
+                      "tagTitle": "hylane",
+                      "text": "hylane"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-vans.svg",
+                  "seeAllLabel": "ver tudo em vans",
+                  "seeAllLink": "/vans"
+                },
+                {
+                  "__editorItemTitle": "new balance",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/574",
+                      "tagTitle": "574",
+                      "text": "574"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/373",
+                      "tagTitle": "373",
+                      "text": "373"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/520",
+                      "tagTitle": "520",
+                      "text": "520"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/530",
+                      "tagTitle": "530",
+                      "text": "530"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/new-balance/9060",
+                      "tagTitle": "9060",
+                      "text": "9060"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-new-balance.svg",
+                  "seeAllLabel": "ver tudo em new balance",
+                  "seeAllLink": "/new-balance"
+                },
+                {
+                  "__editorItemTitle": "mizuno",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/mizuno/cool-ride",
+                      "tagTitle": "cool ride",
+                      "text": "cool ride"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/mizuno/space",
+                      "tagTitle": "space",
+                      "text": "space"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-mizuno.svg",
+                  "seeAllLabel": "ver tudo em mizuno",
+                  "seeAllLink": "/mizuno"
+                },
+                {
+                  "__editorItemTitle": "on",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/on/cloud-play",
+                      "tagTitle": "cloud play",
+                      "text": "cloud play"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/on/cloudhero",
+                      "tagTitle": "cloudhero",
+                      "text": "cloudhero"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-on.svg",
+                  "seeAllLabel": "ver tudo em on",
+                  "seeAllLink": "/on"
+                },
+                {
+                  "__editorItemTitle": "veja",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/veja/v-10",
+                      "tagTitle": "v-10",
+                      "text": "v-10"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/v-12",
+                      "tagTitle": "v-12",
+                      "text": "v-12"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/v-90",
+                      "tagTitle": "v-90",
+                      "text": "v-90"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/esplar",
+                      "tagTitle": "esplar",
+                      "text": "esplar"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/volley",
+                      "tagTitle": "volley",
+                      "text": "volley"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/veja/baby",
+                      "tagTitle": "baby",
+                      "text": "baby"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-veja.svg",
+                  "seeAllLabel": "ver tudo em veja",
+                  "seeAllLink": "/veja"
+                },
+                {
+                  "__editorItemTitle": "asics",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/asics/fantasy",
+                      "tagTitle": "fantasy",
+                      "text": "fantasy"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/asics/buzz",
+                      "tagTitle": "buzz",
+                      "text": "buzz"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/asics/gel-nyc",
+                      "tagTitle": "gel-nyc",
+                      "text": "gel-nyc"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/asics/novablast",
+                      "tagTitle": "novablast",
+                      "text": "novablast"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-asics.png",
+                  "seeAllLabel": "ver tudo em asics",
+                  "seeAllLink": "/asics"
+                },
+                {
+                  "__editorItemTitle": "skechers",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/skechers/garage",
+                      "tagTitle": "garage",
+                      "text": "garage"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/mermaid",
+                      "tagTitle": "mermaid",
+                      "text": "mermaid"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/rainbow",
+                      "tagTitle": "rainbow",
+                      "text": "rainbow"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/wave",
+                      "tagTitle": "wave",
+                      "text": "wave"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/power-jams",
+                      "tagTitle": "power jams",
+                      "text": "power jams"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/skechers/light-storm",
+                      "tagTitle": "light storm",
+                      "text": "light storm"
+                    }
+                  ],
+                  "logo": "assets/img/megamenu/marcas/linha-skechers.svg",
+                  "seeAllLabel": "ver tudo em skechers",
+                  "seeAllLink": "/skechers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "internal",
+          "href": "/roupas-infantis",
+          "tagTitle": "Roupas",
+          "__editorItemTitle": "Roupas",
+          "items": [
+            {
+              "__editorItemTitle": "feminino",
+              "type": "accordion",
+              "column": "1",
+              "items": [
+                {
+                  "__editorItemTitle": "roupas",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/bermuda-e-shorts",
+                      "tagTitle": "bermuda e shorts",
+                      "text": "bermuda e shorts"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/blusao",
+                      "tagTitle": "blusão",
+                      "text": "blusão"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/body",
+                      "tagTitle": "body",
+                      "text": "body"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/calca",
+                      "tagTitle": "calça",
+                      "text": "calça"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/camisa",
+                      "tagTitle": "camisa",
+                      "text": "camisa"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/camiseta",
+                      "tagTitle": "camiseta",
+                      "text": "camiseta"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/conjunto",
+                      "tagTitle": "conjunto",
+                      "text": "conjunto"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/jaqueta",
+                      "tagTitle": "jaqueta",
+                      "text": "jaqueta"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/macacao",
+                      "tagTitle": "macacão",
+                      "text": "macacão"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/vestido-e-saia",
+                      "tagTitle": "vestido e saia",
+                      "text": "vestido e saia"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/feminino/meia",
+                      "tagTitle": "meia",
+                      "text": "meia"
+                    }
+                  ],
+                  "seeAllLabel": "ver tudo em feminino",
+                  "seeAllLink": "/roupas-infantis/feminino"
+                },
+                {
+                  "__editorItemTitle": "acessórios",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/acessorios-infantis/bolsa-e-mochila",
+                      "tagTitle": "bolsa e mochila",
+                      "text": "bolsa e mochila"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/acessorios-infantis/bone",
+                      "tagTitle": "boné",
+                      "text": "boné"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/acessorios-infantis/jibbitz",
+                      "tagTitle": "jibbitz",
+                      "text": "jibbitz"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/acessorios-infantis/meia",
+                      "tagTitle": "meia",
+                      "text": "meia"
+                    }
+                  ],
+                  "seeAllLink": "/acessorios-infantis",
+                  "seeAllLabel": "ver tudo em acessórios"
+                }
+              ],
+              "link": "/roupas-infantis/feminino",
+              "linkLabel": "ver todos em feminino"
+            },
+            {
+              "__editorItemTitle": "masculino",
+              "type": "accordion",
+              "column": "2",
+              "items": [
+                {
+                  "__editorItemTitle": "roupas",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/bermuda-e-shorts",
+                      "tagTitle": "bermuda e shorts",
+                      "text": "bermuda e shorts"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/blusao",
+                      "tagTitle": "blusão",
+                      "text": "blusão"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/body",
+                      "tagTitle": "body",
+                      "text": "body"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/calca",
+                      "tagTitle": "calça",
+                      "text": "calça"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/camisa",
+                      "tagTitle": "camisa",
+                      "text": "camisa"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/camiseta",
+                      "tagTitle": "camiseta",
+                      "text": "camiseta"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/conjunto",
+                      "tagTitle": "conjunto",
+                      "text": "conjunto"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/jaqueta",
+                      "tagTitle": "jaqueta",
+                      "text": "jaqueta"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/macacao",
+                      "tagTitle": "macacão",
+                      "text": "macacão"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/roupas-infantis/masculino/meia",
+                      "tagTitle": "meia",
+                      "text": "meia"
+                    }
+                  ],
+                  "seeAllLabel": "ver tudo em masculino",
+                  "seeAllLink": "/roupas-infantis/masculino"
+                },
+                {
+                  "__editorItemTitle": "acessórios",
+                  "items": [
+                    {
+                      "type": "internal",
+                      "href": "/acessorios-infantis/bolsa-e-mochila",
+                      "tagTitle": "bolsa e mochila",
+                      "text": "bolsa e mochila"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/acessorios-infantis/bone",
+                      "tagTitle": "boné",
+                      "text": "boné"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/acessorios-infantis/jibbitz",
+                      "tagTitle": "jibbitz",
+                      "text": "jibbitz"
+                    },
+                    {
+                      "type": "internal",
+                      "href": "/acessorios-infantis/meia",
+                      "tagTitle": "meia",
+                      "text": "meia"
+                    }
+                  ],
+                  "seeAllLink": "/acessorios-infantis",
+                  "seeAllLabel": "ver tudo em acessórios"
+                }
+              ],
+              "link": "/roupas-infantis/masculino",
+              "linkLabel": "ver todos em masculino"
+            },
+            {
+              "__editorItemTitle": "marcas",
+              "type": "marcas",
+              "column": "3",
+              "items": [
+                {
+                  "__editorItemTitle": "nike",
+                  "image": "assets/img/megamenu/marcas/nike.svg",
+                  "link": {
+                    "url": "/roupas-infantis-nike",
+                    "attributeTitle": "nike"
+                  },
+                  "altText": "nike"
+                },
+                {
+                  "__editorItemTitle": "adidas",
+                  "image": "assets/img/megamenu/marcas/adidas.svg",
+                  "link": {
+                    "url": "/roupas-infantis-adidas",
+                    "attributeTitle": "adidas"
+                  },
+                  "altText": "adidas"
+                },
+                {
+                  "__editorItemTitle": "jordan",
+                  "image": "assets/img/megamenu/marcas/linha-jordan.svg",
+                  "link": {
+                    "url": "/roupas-infantis-jordan",
+                    "attributeTitle": "jordan"
+                  },
+                  "altText": "jordan"
+                },
+                {
+                  "__editorItemTitle": "puma",
+                  "image": "assets/img/megamenu/marcas/puma.svg",
+                  "link": {
+                    "url": "/roupas-infantis-puma",
+                    "attributeTitle": "puma"
+                  },
+                  "altText": "puma"
+                },
+                {
+                  "__editorItemTitle": "lupo",
+                  "image": "assets/img/megamenu/marcas/lupo.svg",
+                  "link": {
+                    "url": "/roupas-infantis-lupo",
+                    "attributeTitle": "lupo"
+                  },
+                  "altText": "lupo"
+                },
+                {
+                  "__editorItemTitle": "nba",
+                  "image": "",
+                  "link": {
+                    "url": "/roupas-infantis-nba",
+                    "attributeTitle": "nba"
+                  },
+                  "altText": "nba"
+                },
+                {
+                  "__editorItemTitle": "nfl",
+                  "image": "",
+                  "link": {
+                    "url": "/roupas-infantis-nfl",
+                    "attributeTitle": "nfl"
+                  },
+                  "altText": "nfl"
+                },
+                {
+                  "__editorItemTitle": "new balance",
+                  "image": "assets/img/megamenu/marcas/new-balance.svg",
+                  "link": {
+                    "url": "/roupas-infantis-new-balance",
+                    "attributeTitle": "new balance"
+                  },
+                  "altText": "new balance"
+                },
+                {
+                  "__editorItemTitle": "vans",
+                  "image": "assets/img/megamenu/marcas/vans.svg",
+                  "link": {
+                    "url": "/roupas-infantis-vans",
+                    "attributeTitle": "vans"
+                  },
+                  "altText": "vans"
+                },
+                {
+                  "__editorItemTitle": "converse",
+                  "image": "assets/img/megamenu/marcas/converse.svg",
+                  "link": {
+                    "url": "/roupas-infantis-converse",
+                    "attributeTitle": "converse"
+                  },
+                  "altText": "converse"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "internal",
+          "href": "/marcas",
+          "tagTitle": "Marcas",
+          "__editorItemTitle": "Marcas",
+          "items": [
+            {
+              "__editorItemTitle": "marcas",
+              "type": "marcas",
+              "column": "1",
+              "items": [
+                {
+                  "__editorItemTitle": "nike",
+                  "image": "assets/img/megamenu/marcas/nike.svg",
+                  "link": {
+                    "url": "/nike",
+                    "attributeTitle": "nike"
+                  },
+                  "altText": "nike"
+                },
+                {
+                  "__editorItemTitle": "jordan",
+                  "image": "assets/img/megamenu/marcas/linha-jordan.svg",
+                  "link": {
+                    "url": "/jordan",
+                    "attributeTitle": "jordan"
+                  },
+                  "altText": "jordan"
+                },
+                {
+                  "__editorItemTitle": "adidas",
+                  "image": "assets/img/megamenu/marcas/adidas.svg",
+                  "link": {
+                    "url": "/adidas",
+                    "attributeTitle": "adidas"
+                  },
+                  "altText": "adidas"
+                },
+                {
+                  "__editorItemTitle": "puma",
+                  "image": "assets/img/megamenu/marcas/puma.svg",
+                  "link": {
+                    "url": "/puma",
+                    "attributeTitle": "puma"
+                  },
+                  "altText": "puma"
+                },
+                {
+                  "__editorItemTitle": "converse",
+                  "image": "assets/img/megamenu/marcas/converse.svg",
+                  "link": {
+                    "url": "/converse",
+                    "attributeTitle": "converse"
+                  },
+                  "altText": "converse"
+                },
+                {
+                  "__editorItemTitle": "vans",
+                  "image": "assets/img/megamenu/marcas/vans.svg",
+                  "link": {
+                    "url": "/vans",
+                    "attributeTitle": "vans"
+                  },
+                  "altText": "vans"
+                },
+                {
+                  "__editorItemTitle": "fila",
+                  "image": "assets/img/megamenu/marcas/fila.svg",
+                  "link": {
+                    "url": "/fila",
+                    "attributeTitle": "fila"
+                  },
+                  "altText": "fila"
+                },
+                {
+                  "__editorItemTitle": "crocs",
+                  "image": "assets/img/megamenu/marcas/crocs.svg",
+                  "link": {
+                    "url": "/crocs",
+                    "attributeTitle": "crocs"
+                  },
+                  "altText": "crocs"
+                },
+                {
+                  "__editorItemTitle": "asics",
+                  "image": "assets/img/megamenu/marcas/asics.svg",
+                  "link": {
+                    "url": "/asics",
+                    "attributeTitle": "asics"
+                  },
+                  "altText": "asics"
+                },
+                {
+                  "__editorItemTitle": "rider",
+                  "image": "",
+                  "link": {
+                    "url": "/rider",
+                    "attributeTitle": "rider"
+                  },
+                  "altText": "rider"
+                },
+                {
+                  "__editorItemTitle": "new balance",
+                  "image": "assets/img/megamenu/marcas/new-balance.svg",
+                  "link": {
+                    "url": "/new-balance",
+                    "attributeTitle": "new balance"
+                  },
+                  "altText": "new balance"
+                },
+                {
+                  "__editorItemTitle": "umbro",
+                  "image": "",
+                  "link": {
+                    "url": "/umbro",
+                    "attributeTitle": "umbro"
+                  },
+                  "altText": "umbro"
+                },
+                {
+                  "__editorItemTitle": "nba",
+                  "image": "",
+                  "link": {
+                    "url": "/nba",
+                    "attributeTitle": "nba"
+                  },
+                  "altText": "nba"
+                },
+                {
+                  "__editorItemTitle": "jansport",
+                  "image": "assets/img/megamenu/marcas/jansport.svg",
+                  "link": {
+                    "url": "/jansport",
+                    "attributeTitle": "jansport"
+                  },
+                  "altText": "jansport"
+                },
+                {
+                  "__editorItemTitle": "on",
+                  "image": "assets/img/megamenu/marcas/on.svg",
+                  "link": {
+                    "url": "/on",
+                    "attributeTitle": "on"
+                  },
+                  "altText": "on"
+                },
+                {
+                  "__editorItemTitle": "nfl",
+                  "image": "",
+                  "link": {
+                    "url": "/nfl",
+                    "attributeTitle": "nfl"
+                  },
+                  "altText": "nfl"
+                },
+                {
+                  "__editorItemTitle": "mizuno",
+                  "image": "assets/img/megamenu/marcas/mizuno.svg",
+                  "link": {
+                    "url": "/mizuno",
+                    "attributeTitle": "mizuno"
+                  },
+                  "altText": "mizuno"
+                },
+                {
+                  "__editorItemTitle": "lupo",
+                  "image": "assets/img/megamenu/marcas/lupo.svg",
+                  "link": {
+                    "url": "/lupo",
+                    "attributeTitle": "lupo"
+                  },
+                  "altText": "lupo"
+                },
+                {
+                  "__editorItemTitle": "veja",
+                  "image": "assets/img/megamenu/marcas/linha-veja.svg",
+                  "link": {
+                    "url": "/veja",
+                    "attributeTitle": "veja"
+                  },
+                  "altText": "veja"
+                },
+                {
+                  "__editorItemTitle": "cartago",
+                  "image": "",
+                  "link": {
+                    "url": "/cartago",
+                    "attributeTitle": "cartago"
+                  },
+                  "altText": "cartago"
+                },
+                {
+                  "__editorItemTitle": "skechers",
+                  "image": "assets/img/megamenu/marcas/linha-skechers.svg",
+                  "link": {
+                    "url": "/skechers",
+                    "attributeTitle": "skechers"
+                  },
+                  "altText": "skechers"
+                }
+              ],
+              "fullWidth": true,
+              "link": "/marcas",
+              "linkLabel": "ver tudo"
+            }
+          ]
+        },
+        {
+          "type": "internal",
+          "href": "/outlet",
+          "tagTitle": "Outlet",
+          "__editorItemTitle": "Outlet",
+          "banner": {
+            "image": {
+              "desktop": "assets/img/megamenu/destaques/banner-dunk-low.png",
+              "mobile": ""
+            },
+            "title": "Nike dunk low",
+            "logo": "assets/img/megamenu/destaques/banner-logo-nike.svg",
+            "link": {
+              "url": "/nike"
+            }
+          },
+          "items": [
+            {
+              "__editorItemTitle": "tênis",
+              "type": "menu",
+              "column": "1",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/outlet-tenis-infantis-nike",
+                  "tagTitle": "nike",
+                  "text": "nike"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-tenis-infantis-adidas",
+                  "tagTitle": "adidas",
+                  "text": "adidas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-tenis-infantis-jordan",
+                  "tagTitle": "jordan",
+                  "text": "jordan"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-tenis-infantis-asics",
+                  "tagTitle": "asics",
+                  "text": "asics"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-tenis-infantis-fila",
+                  "tagTitle": "fila",
+                  "text": "fila"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-tenis-infantis-mizuno",
+                  "tagTitle": "mizuno",
+                  "text": "mizuno"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-tenis-infantis-on",
+                  "tagTitle": "on",
+                  "text": "on"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-tenis-infantis-new-balance",
+                  "tagTitle": "new balance",
+                  "text": "new balance"
+                }
+              ],
+              "link": "/outlet-tenis-infantis",
+              "linkLabel": "ver tudo em tênis"
+            },
+            {
+              "__editorItemTitle": "chinelos e sandálias",
+              "type": "menu",
+              "column": "1",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/outlet-chinelos-e-sandalias-infantis-nike",
+                  "tagTitle": "nike",
+                  "text": "nike"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-chinelos-e-sandalias-infantis-adidas",
+                  "tagTitle": "adidas",
+                  "text": "adidas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-chinelos-e-sandalias-infantis-puma",
+                  "tagTitle": "puma",
+                  "text": "puma"
+                }
+              ],
+              "link": "/outlet-chinelos-e-sandalias-infantis",
+              "linkLabel": "ver tudo em chinelos e sandálias"
+            },
+            {
+              "__editorItemTitle": "roupas",
+              "type": "menu",
+              "column": "2",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/outlet-roupas-infantis-calcas",
+                  "tagTitle": "calças",
+                  "text": "calças"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-roupas-infantis-camisetas",
+                  "tagTitle": "camisetas",
+                  "text": "camisetas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-roupas-infantis-blusoes",
+                  "tagTitle": "blusões",
+                  "text": "blusões"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-roupas-infantis-conjuntos",
+                  "tagTitle": "conjuntos",
+                  "text": "conjuntos"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-roupas-infantis-shorts-e-bermudas",
+                  "tagTitle": "shorts e bermudas",
+                  "text": "shorts e bermudas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-roupas-infantis-regatas",
+                  "tagTitle": "regatas",
+                  "text": "regatas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-roupas-infantis-jaquetas",
+                  "tagTitle": "jaquetas",
+                  "text": "jaquetas"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-roupas-infantis-meias",
+                  "tagTitle": "meias",
+                  "text": "meias"
+                }
+              ],
+              "link": "/outlet-roupas-infantis",
+              "linkLabel": "ver tudo em roupas"
+            },
+            {
+              "__editorItemTitle": "acessórios",
+              "type": "menu",
+              "column": "2",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/outlet-acessorios-infantis-bones-e-buckets",
+                  "tagTitle": "bonés e buckets",
+                  "text": "bonés e buckets"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet-acessorios-infantis-bolsas-e-mochilas",
+                  "tagTitle": "bolsas e mochilas",
+                  "text": "bolsas e mochilas"
+                }
+              ],
+              "link": "/outlet-acessorios-infantis",
+              "linkLabel": "ver tudo em acessórios"
+            },
+            {
+              "__editorItemTitle": "navegue por preço",
+              "type": "button",
+              "column": "3",
+              "items": [
+                {
+                  "__editorItemTitle": "até R$ 99,99",
+                  "link": {
+                    "url": "/outlet?priceRange=1%20TO%2099.99",
+                    "attributeTitle": "até R$ 99,99"
+                  }
+                },
+                {
+                  "__editorItemTitle": "R$ 100 a R$ 299,99",
+                  "link": {
+                    "url": "/outlet?priceRange=100%20TO%20299.99",
+                    "attributeTitle": "R$ 100 a R$ 299,99"
+                  }
+                },
+                {
+                  "__editorItemTitle": "acima de R$ 500,00",
+                  "link": {
+                    "url": "/outlet?priceRange=500%20TO%2099999",
+                    "attributeTitle": "acima de R$ 500,00"
+                  }
+                }
+              ]
+            },
+            {
+              "__editorItemTitle": "navegue por tamanho",
+              "type": "tamanho",
+              "column": "3",
+              "link": "/outlet",
+              "linkLabel": "ver todos os tamanhos",
+              "items": [
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/16/outlet/tenis&searchState",
+                  "tagTitle": "16",
+                  "text": "16"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/17/outlet/tenis&searchState",
+                  "tagTitle": "17",
+                  "text": "17"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/18/outlet/tenis&searchState",
+                  "tagTitle": "18",
+                  "text": "18"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/19/outlet/tenis&searchState",
+                  "tagTitle": "19",
+                  "text": "19"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/20/outlet/tenis&searchState",
+                  "tagTitle": "20",
+                  "text": "20"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/21/outlet/tenis&searchState",
+                  "tagTitle": "21",
+                  "text": "21"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/22/outlet/tenis&searchState",
+                  "tagTitle": "22",
+                  "text": "22"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/23/outlet/tenis&searchState",
+                  "tagTitle": "23",
+                  "text": "23"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/24/outlet/tenis&searchState",
+                  "tagTitle": "24",
+                  "text": "24"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/25/outlet/tenis&searchState",
+                  "tagTitle": "25",
+                  "text": "25"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/26/outlet/tenis&searchState",
+                  "tagTitle": "26",
+                  "text": "26"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/27/outlet/tenis&searchState",
+                  "tagTitle": "27",
+                  "text": "27"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/28/outlet/tenis&searchState",
+                  "tagTitle": "28",
+                  "text": "28"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/29/outlet/tenis&searchState",
+                  "tagTitle": "29",
+                  "text": "29"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/30/outlet/tenis&searchState",
+                  "tagTitle": "30",
+                  "text": "30"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/31/outlet/tenis&searchState",
+                  "tagTitle": "31",
+                  "text": "31"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/32/outlet/tenis&searchState",
+                  "tagTitle": "32",
+                  "text": "32"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/33/outlet/tenis&searchState",
+                  "tagTitle": "33",
+                  "text": "33"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/34/outlet/tenis&searchState",
+                  "tagTitle": "34",
+                  "text": "34"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/35/outlet/tenis&searchState",
+                  "tagTitle": "35",
+                  "text": "35"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/36/outlet/tenis&searchState",
+                  "tagTitle": "36",
+                  "text": "36"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/37/outlet/tenis&searchState",
+                  "tagTitle": "37",
+                  "text": "37"
+                },
+                {
+                  "type": "internal",
+                  "href": "/outlet?initialMap=colecao&initialQuery=outlet&map=selecione-o-tamanho,colecao,tipo-de-produto&query=/38/outlet/tenis&searchState",
+                  "tagTitle": "38",
+                  "text": "38"
+                }
+              ]
+            },
+            {
+              "__editorItemTitle": "marcas",
+              "type": "marcas",
+              "column": "4",
+              "items": [
+                {
+                  "__editorItemTitle": "adidas",
+                  "image": "assets/img/megamenu/marcas/adidas.svg",
+                  "link": {
+                    "url": "/adidas",
+                    "attributeTitle": "adidas"
+                  },
+                  "altText": "adidas"
+                },
+                {
+                  "__editorItemTitle": "asics",
+                  "image": "assets/img/megamenu/marcas/asics.svg",
+                  "link": {
+                    "url": "/asics",
+                    "attributeTitle": "asics"
+                  },
+                  "altText": "asics"
+                },
+                {
+                  "__editorItemTitle": "converse",
+                  "image": "assets/img/megamenu/marcas/converse.svg",
+                  "link": {
+                    "url": "/converse",
+                    "attributeTitle": "converse"
+                  },
+                  "altText": "converse"
+                },
+                {
+                  "__editorItemTitle": "fila",
+                  "image": "assets/img/megamenu/marcas/fila.svg",
+                  "link": {
+                    "url": "/fila",
+                    "attributeTitle": "fila"
+                  },
+                  "altText": "fila"
+                },
+                {
+                  "__editorItemTitle": "jansport",
+                  "image": "assets/img/megamenu/marcas/jansport.svg",
+                  "link": {
+                    "url": "/jansport",
+                    "attributeTitle": "jansport"
+                  },
+                  "altText": "jansport"
+                },
+                {
+                  "__editorItemTitle": "mizuno",
+                  "image": "assets/img/megamenu/marcas/mizuno.svg",
+                  "link": {
+                    "url": "/mizuno",
+                    "attributeTitle": "mizuno"
+                  },
+                  "altText": "mizuno"
+                },
+                {
+                  "__editorItemTitle": "new balance",
+                  "image": "assets/img/megamenu/marcas/new-balance.svg",
+                  "link": {
+                    "url": "/new-balance",
+                    "attributeTitle": "new balance"
+                  },
+                  "altText": "new balance"
+                },
+                {
+                  "__editorItemTitle": "marca 08",
+                  "image": "assets/img/megamenu/marcas/marca-08.svg",
+                  "link": {
+                    "url": "#",
+                    "attributeTitle": "marca 08"
+                  },
+                  "altText": "marca 08"
+                },
+                {
+                  "__editorItemTitle": "step defend",
+                  "image": "assets/img/megamenu/marcas/step-defend.svg",
+                  "link": {
+                    "url": "/step-defend",
+                    "attributeTitle": "step defend"
+                  },
+                  "altText": "step defend"
+                },
+                {
+                  "__editorItemTitle": "under armour",
+                  "image": "assets/img/megamenu/marcas/under-armour.svg",
+                  "link": {
+                    "url": "/under-armour",
+                    "attributeTitle": "under armour"
+                  },
+                  "altText": "under armour"
+                },
+                {
+                  "__editorItemTitle": "vans",
+                  "image": "assets/img/megamenu/marcas/vans.svg",
+                  "link": {
+                    "url": "/vans",
+                    "attributeTitle": "vans"
+                  },
+                  "altText": "vans"
+                },
+                {
+                  "__editorItemTitle": "nike",
+                  "image": "assets/img/megamenu/marcas/nike.svg",
+                  "link": {
+                    "url": "/nike",
+                    "attributeTitle": "nike"
+                  },
+                  "altText": "nike"
+                },
+                {
+                  "__editorItemTitle": "on",
+                  "image": "assets/img/megamenu/marcas/on.svg",
+                  "link": {
+                    "url": "/on",
+                    "attributeTitle": "on"
+                  },
+                  "altText": "on"
+                },
+                {
+                  "__editorItemTitle": "puma",
+                  "image": "assets/img/megamenu/marcas/puma.svg",
+                  "link": {
+                    "url": "/puma",
+                    "attributeTitle": "puma"
+                  },
+                  "altText": "puma"
+                },
+                {
+                  "__editorItemTitle": "lupo",
+                  "image": "assets/img/megamenu/marcas/lupo.svg",
+                  "link": {
+                    "url": "/lupo",
+                    "attributeTitle": "lupo"
+                  },
+                  "altText": "lupo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

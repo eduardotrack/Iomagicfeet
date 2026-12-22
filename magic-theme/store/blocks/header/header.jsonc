@@ -190,7 +190,8 @@
       "fullWidth": true
     },
     "children": [
-      "vtex.menu@2.x:menu#main-menu"
+      // "vtex.menu@2.x:menu#main-menu",
+      "pd-mega-menu"
     ]
   },
   // HEADER DESKTOP END
@@ -248,7 +249,12 @@
     "props": {
       "blockClass": "header__main--mob"
     },
-    "children": ["drawer#search-mobile", "minicart.v2#main-header", "drawer#header-mobile"]
+    "children": [
+      "drawer#search-mobile",
+      "minicart.v2#main-header",
+      // "drawer#header-mobile",
+      "pd-mega-menu"
+    ]
   },
 
   "drawer#search-mobile": {
