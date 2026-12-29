@@ -2720,6 +2720,7 @@ a#payment-group-instantPaymentPaymentGroup[data-name='Pix'] span:after {
 .orderform-template-holder #payment-data .payment-group-list-btn {
   width: 100%;
   display: flex;
+  flex-direction: column;
 }
 
 .orderform-template-holder #payment-data .payment-group-item:first-child:nth-last-child(n + 3),
@@ -2731,6 +2732,7 @@ a#payment-group-instantPaymentPaymentGroup[data-name='Pix'] span:after {
 @media (max-width: 767px) {
   .orderform-template-holder #payment-data .payment-group-list-btn {
     display: block;
+    margin-right: 0;
   }
 }
 
@@ -2761,13 +2763,30 @@ p.input.ship-complement.text .the-counter {
   color: #999999;
 }
 
-.orderform-template-holder #payment-data #payment-group-PagalevePaymentGroup .payment-group-item-text {
-  font-size: 0 !important;
+/* Pagaleve: troca o conteúdo visual (imagem) por texto simples */
+#payment-data .PagalevePaymentGroup > *,
+#payment-data .PagalevePixAVistaPaymentGroup > * {
+  display: none !important;
 }
 
-#payment-group-PagalevePaymentGroup .payment-group-item-text::before {
-  content: 'Pix Parcelado';
-  font-size: 13px;
+#payment-data .PagalevePaymentGroup::after,
+#payment-data .PagalevePixAVistaPaymentGroup::after {
+  display: block;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  text-align: left;
+  text-transform: none;
+}
+
+#payment-data .PagalevePaymentGroup::after {
+  content: 'Ao clicar em Finalizar compra, você será redirecionado para a Pagaleve para concluir seu Pix em 4x sem juros de forma rápida e segura.';
+  font-size: 12px;
+}
+
+#payment-data .PagalevePixAVistaPaymentGroup::after {
+  content: 'Ao clicar em Finalizar compra, seu código Pix será gerado.';
+  font-size: 12px;
 }
 
 .boxDataAlert {
