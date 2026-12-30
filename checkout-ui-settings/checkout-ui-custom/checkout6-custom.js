@@ -640,6 +640,7 @@
     $(window).on('orderFormUpdated.vtex', validateStep)
     window.cart.items.subscribe(validateStep)
     $(window).on('hashchange', validateStep)
+    console.log("retailrocket off");
   }
 
   // quando DOM estiver pronto
@@ -872,17 +873,17 @@ $(window).on('orderFormUpdated.vtex', function (evt, orderForm) {
 
 /* TAGS */
 
-$(window).on('orderFormUpdated.vtex', function (evt, orderForm) {
-  let checkCart = orderForm.items.length || null
+// $(window).on('orderFormUpdated.vtex', function (evt, orderForm) {
+//   let checkCart = orderForm.items.length || null
 
-  if (checkCart == 0) {
-    $('*[data-retailrocket-markup-block="635abf30020e5a151a7ecedc"]').removeAttr('initialized')
-    $('*[data-retailrocket-markup-block="635abf26020e5a151a7ecedb"]').removeAttr('initialized')
+//   if (checkCart == 0) {
+//     $('*[data-retailrocket-markup-block="635abf30020e5a151a7ecedc"]').removeAttr('initialized')
+//     $('*[data-retailrocket-markup-block="635abf26020e5a151a7ecedb"]').removeAttr('initialized')
 
-    delete retailrocket.modules.duplicates
-    retailrocket.markup.render()
-  }
-})
+//     delete retailrocket.modules.duplicates
+//     retailrocket.markup.render()
+//   }
+// })
 
 
 // Aviso sobre retirada
