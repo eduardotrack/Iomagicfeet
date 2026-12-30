@@ -2782,11 +2782,13 @@ p.input.ship-complement.text .the-counter {
 #payment-data .PagalevePaymentGroup::after {
   content: 'Ao clicar em Finalizar compra, você será redirecionado para a Pagaleve para concluir seu Pix em 4x sem juros de forma rápida e segura.';
   font-size: 12px;
+  text-decoration: none;
 }
 
 #payment-data .PagalevePixAVistaPaymentGroup::after {
   content: 'Ao clicar em Finalizar compra, seu código Pix será gerado.';
   font-size: 12px;
+  text-decoration: none;
 }
 
 .boxDataAlert {
